@@ -1,0 +1,30 @@
+{
+  "capabilities": [],
+  "claims": [],
+  "domain_runtime_dependencies": [],
+  "evidence_maturity": "architecture_only",
+  "lifecycle": "public_repository",
+  "owner_group": "SCPN-QUANTUM-COMPUTING-SYSTEMS",
+  "planned_owned_schema_ids": [
+    "scpn_qc_qec.code_description.v1",
+    "scpn_qc_qec.syndrome_record.v1",
+    "scpn_qc_qec.logical_observable.v1",
+    "scpn_qc_qec.decoder_comparison.v1",
+    "scpn_qc_qec.resource_estimate.v1"
+  ],
+  "public_remote": "https://github.com/anulum/scpn-qc-qec",
+  "qualified_owned_schema_ids": [],
+  "repository_name": "SCPN-QC-QEC",
+  "tooling_python": {
+    "actual_version": "3.13.16",
+    "design_baseline": "3.13",
+    "development_lock_sha256": "3884b26eb632beffb7d727c90f4eba6949556f0fa8ed0e50b0846222b5a9b611",
+    "supported_range": ">=3.13.16,<3.14"
+  },
+  "validation_profile": {
+    "id": "gotm.enterprise-repository-tier0.local-scaffold",
+    "profile_sha256": "f453a70eae008c41f8d26a1f495ec3636f64739bcedb9caac0bdf8774300905c",
+    "revision": "2026-10-04",
+    "standard_sha256": "8421674a61444474447fad2f4d2bfc54dc5a1ea12ae988785e57dbcab385938c"
+  }
+}

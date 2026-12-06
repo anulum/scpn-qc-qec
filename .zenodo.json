@@ -1,12 +1,19 @@
 {
-  "title": "SCPN-QC-QEC",
-  "description": "Quantum error-correction analysis, logical observables, decoding-related interfaces and fault-tolerant resource estimates.",
   "creators": [
     {
+      "affiliation": "ANULUM",
       "name": "Šotek, Miroslav",
       "orcid": "0009-0009-3560-0851"
     }
   ],
+  "description": "Architecture-only repository validation tooling and design for quantum error-correction analysis: code descriptions, syndrome records, logical observables compared with a reference decoder, and fault-tolerant resource estimates. No analysis or record schema is released.",
+  "keywords": [
+    "quantum error correction",
+    "surface code",
+    "decoding",
+    "fault-tolerant resource estimation"
+  ],
   "license": "AGPL-3.0-or-later",
+  "title": "SCPN QC QEC",
   "upload_type": "software"
 }
