@@ -17,6 +17,7 @@ Error-correction analyses depend on details that are easy to change unnoticed: b
 ## Decision
 
 **What SCPN QC QEC owns:**
+
 - code description;
 - syndrome record;
 - logical observable;
@@ -40,6 +41,7 @@ Error-correction analyses depend on details that are easy to change unnoticed: b
 **What it cannot qualify:** unimplemented schemas, checks or records.
 
 **Architectural consequences:**
+
 - Every logical result names its decoder and reference.
 - Independent decoder verification stays in Decoder Witness.
 - A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.

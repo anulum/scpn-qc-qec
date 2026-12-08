@@ -33,6 +33,7 @@ SCPN QC QEC is part of the **SCPN Quantum Computing Systems** group (SCPN-QUANTU
 There is no decode or estimate command, no registered record format, and no decoded syndrome or resource estimate.
 
 **What does not exist yet:**
+
 - a decoder interface or its CI;
 - a syndrome or logical-observable record;
 - a resource estimate;
@@ -62,6 +63,7 @@ There is no decode or estimate command, no registered record format, and no deco
 **Downstream:** error-correction and resource-estimation users read its records; Decoder Witness checks decoder results independently.
 
 **Explicit non-claims and operating boundaries:**
+
 - A changed boundary, an omitted loss or an incompatible code distance is refused.
 - Every logical result names the decoder that produced it and is compared with an established reference decoder.
 - A resource estimate is a model output with its assumptions, not a hardware result.
@@ -70,6 +72,7 @@ There is no decode or estimate command, no registered record format, and no deco
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -92,6 +95,7 @@ None of the planned record schemas is registered or qualified by this foundation
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service, released package or DOI;
 - a public CI status;
 - a decoded syndrome, a logical observable or a resource estimate.
@@ -117,6 +121,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

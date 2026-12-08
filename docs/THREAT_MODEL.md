@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - code descriptions;
 - syndrome data;
 - decoder settings.
 
 They grant no authority to:
+
 - change a boundary or code distance;
 - omit losses;
 - present an estimate as a hardware result.
