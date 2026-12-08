@@ -17,6 +17,7 @@
   "datePublished": "2026-12-08",
   "description": "Architecture-only repository validation tooling and design for quantum error-correction analysis: code descriptions, syndrome records, logical observables compared with a reference decoder, and fault-tolerant resource estimates. No analysis or record schema is released.",
   "developmentStatus": "https://www.repostatus.org/#concept",
+  "identifier": "https://doi.org/10.5281/zenodo.24981627",
   "issueTracker": "https://github.com/anulum/scpn-qc-qec/issues",
   "keywords": [
     "quantum error correction",
