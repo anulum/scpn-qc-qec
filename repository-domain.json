@@ -16,9 +16,9 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "SCPN-QC-QEC",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "8a31e98aa24e783f619c374bb9ef6deff4aa01c333be6c7c1f22e6304892ca74",
+    "development_lock_sha256": "f55229ecc380e4ca5324ae798f4e001ddf60fbb2331936ea5200c7e6278a5df9",
     "supported_range": ">=3.13.16,<3.14"
   },
   "validation_profile": {

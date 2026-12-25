@@ -169,6 +169,7 @@ PUBLIC_PATHS = REQUIRED_PATHS | frozenset(
         "tests/test_foundation_facts.py",
         "tests/test_foundation_pins.py",
         "tests/test_check_shared_tools.py",
+        "tests/test_release_rules.py",
         "workflow-provenance.json",
         "workflow-provenance.json.license",
     )
@@ -177,7 +178,7 @@ PUBLIC_PATHS = REQUIRED_PATHS | frozenset(
 SELECTED_CONFIGURATION = {
     ".gitignore": "d8dc3654a82827535920dfa78d3d0fdd2506e276b6c57448d873c470c95d44cc",
     ".gitattributes": "096d52a5faeb9590a951b50e71d8ed0e91b9731fa305d1838b8444d10ae5fd7a",
-    ".github/dependabot.yml": "466dad5504ce10f29484802d52115d486c667ce75d1c873f5ddaa56c6fc0938a",
+    ".github/dependabot.yml": "00328493add30a6665ffaee4848be8fb565b3b14eef68dc29cb06d51981533fd",
 }
 DIRECTORIES = frozenset({"LICENSES", "tests"})
 EXCLUDED = frozenset(
