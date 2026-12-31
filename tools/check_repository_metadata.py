@@ -22,7 +22,7 @@ REPOSITORY_NAME = "SCPN-QC-QEC"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/scpn-qc-qec"
-LOCK_SHA256 = "807ce0562f98e218ac47eed4fb64bd86f7231ca288ef892242e6e56d97fbc8fb"
+LOCK_SHA256 = "7db61ca4f64aa15cd73b629b941d28409f12d7498ed8682eda1e77bfdab9e3c8"
 MAX_INPUT_BYTES = 1_048_576
 #: The five record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
